@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: frontend
-          image: nizamuddin1n/ai-task-frontend:latest
+          image: nizamuddin1n/ai-task-frontend:54e9be6927946cf0bd9c1d3d274e0e117cf2b041
           ports:
             - containerPort: 80
           resources:
