@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: backend
-          image: nizamuddin1n/ai-task-backend:54e9be6927946cf0bd9c1d3d274e0e117cf2b041
+          image: nizamuddin1n/ai-task-backend:b3f09c631f79237a86798330961db11a7d985b9b
           ports:
             - containerPort: 5000
           envFrom:
